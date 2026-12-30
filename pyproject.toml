@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-hybrid"
+version = "0.1.0"
+description = "Hybrid Windows & YouTube AI agent combining Gemini Interactions API and offline Ollama"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=3.8.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "psutil>=6.0.0",
+    "Pillow>=10.0.0",
+    "google-api-python-client>=2.140.0",
+    "google-auth-oauthlib>=1.2.0",
+    "google-auth-httplib2>=0.2.0",
+]
+
+[project.scripts]
+jarvis-hud = "jarvis.server:main"
+jarvis-cli = "jarvis.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["jarvis*"]
+
+[tool.setuptools.package-data]
+jarvis = ["ui/*.html"]

@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+config/youtube_client_secret.json
+config/youtube_token.json
+data/
+logs/
+*.png
